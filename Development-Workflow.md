@@ -107,6 +107,7 @@ Once your project is set up, follow these steps for all development work:
         * Examples: `utils.py`, `data_processing.py`, `user_auth_service.py`
         * Avoid: `Utils.py`, `DataProcessing.py`, `user-auth-service.py` (hyphens are not import-friendly).
     * **Packages:** Python package names (directories containing an `__init__.py` file) should also have short, all-lowercase names. The use of underscores is generally discouraged for package names if the name is clear without them, but they are permissible.
+* **Format the code:** It is essential to format the code before pushing. This ensures that fewer problems will occur when running against the CI/CD pipeline. If you are using PyCharm, you can use `Ctrl+Alt+L` on Windows\Linux machine and `Cmd+Option+L` on macOS.
 
 ### d. Pull Request (PR) Process
 
