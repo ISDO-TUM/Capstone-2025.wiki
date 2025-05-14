@@ -102,6 +102,11 @@ Once your project is set up, follow these steps for all development work:
 
 * **Remove Unused Imports:** Before committing your changes and creating a PR, ensure you have removed any unused imports from your code files. This keeps the codebase clean and reduces clutter.
 * **Write Clear Commit Messages:** Follow standard practices for writing good commit messages. A good commit message is concise and describes the change.
+* **File Naming Conventions (PEP 8):**
+    * **Modules:** Module filenames (files ending in `.py`) should have short, all-lowercase names. Underscores (`_`) can be used in the module name if it improves readability.
+        * Examples: `utils.py`, `data_processing.py`, `user_auth_service.py`
+        * Avoid: `Utils.py`, `DataProcessing.py`, `user-auth-service.py` (hyphens are not import-friendly).
+    * **Packages:** Python package names (directories containing an `__init__.py` file) should also have short, all-lowercase names. The use of underscores is generally discouraged for package names if the name is clear without them, but they are permissible.
 
 ### d. Pull Request (PR) Process
 
