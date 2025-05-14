@@ -1,6 +1,6 @@
 # Development Workflow
 
-This page outlines the steps and best practices for setting up your development environment and contributing to the [Your Project Name] project. Adhering to this workflow ensures code quality, consistency, and a smooth collaboration process.
+This page outlines the steps and best practices for setting up your development environment and contributing to the Capstone-2025 project. Adhering to this workflow ensures code quality, consistency, and a smooth collaboration process.
 
 ## 1. Project Setup
 
