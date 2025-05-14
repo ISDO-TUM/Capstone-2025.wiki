@@ -89,7 +89,7 @@ Once your project is set up, follow these steps for all development work:
     * `issue-65-new-login-page`
     * `issue-123-new-llm-prompt`
     ```bash
-    git checkout -b feature/my-new-feature
+    git checkout -b issue-130-my-new-feature
     ```
 
 ### b. Issue Tracking
@@ -108,7 +108,7 @@ Once your project is set up, follow these steps for all development work:
 1.  **Push Your Branch:**
     Once your changes are complete and committed locally, push your branch to the remote repository:
     ```bash
-    git push origin feature/my-new-feature
+    git push origin issue-130-my-new-feature
     ```
 
 2.  **Create a Pull Request:**
