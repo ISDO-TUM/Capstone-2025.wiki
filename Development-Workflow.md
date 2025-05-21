@@ -92,11 +92,41 @@ Once your project is set up, follow these steps for all development work:
     git checkout -b issue-130-my-new-feature
     ```
 
-### b. Issue Tracking
+### b. Naming the PR  <!-- or “Branch & PR Naming” if you prefer -->
 
-* **Link PRs to Issues:** Every Pull Request (PR) **must** be connected to an existing issue in the GitHub issue tracker.
-    * If an issue doesn't exist for the work you are doing, please create one first, detailing the problem or feature.
-    * When creating your PR, include keywords like "Closes #issue_number", "Fixes #issue_number", or "Resolves #issue_number" in the PR description. This will automatically link the PR to the issue and close the issue when the PR is merged. (e.g., `Closes #42`)
+The name of a pull-request (PR) matters because it becomes the merge commit that lands in **`main`**.  
+Use the following convention so every teammate can tell—at a glance—what the change is about.
+
+---
+
+#### Anatomy of a PR name
+
+[Keyword]/Short summary
+
+**Example**
+
+`add/new-agent-manager-framework`
+
+---
+
+#### Keyword
+
+The keyword must be the very first token in the title.  
+Choose one from the standard list below:
+
+| Keyword    | Meaning                                                                                          |
+|------------|--------------------------------------------------------------------------------------------------|
+| **Add**        | Create a capability &mdash; e.g. feature, test, dependency.                                    |
+| **Remove**     | Remove a capability &mdash; e.g. feature, test, dependency.                                    |
+| **Refactor**   | Update existing code and/or perform refactoring.                                              |
+| **Bugfix**     | Fix an issue &mdash; bug, typo, accident, misstatement.                                        |
+| **Bump**       | Increase a version &mdash; typically a dependency upgrade.                                    |
+| **Build**      | Change **only** the build process, tooling, or infrastructure.                                |
+| **Document**   | Documentation-only change.                                                                    |
+| **Localize**   | String and localization-related changes.                                                      |
+| **Revert**     | Revert a previous commit.                                                                     |
+
+---
 
 ### c. Development Best Practices
 
